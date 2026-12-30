@@ -1,0 +1,14 @@
+target/
+.mvn/
+mvnw
+mvnw.cmd
+.git/
+.gitignore
+.vscode/
+.idea/
+*.iml
+HELP.md
+.env
+.env.*
+!.env.example
+schema.sql
